@@ -23,7 +23,7 @@ function BootstrapGate() {
     return (
       <SafeAreaView style={styles.center}>
         <ActivityIndicator size="large" color={COLORS.primary} />
-        <Text style={styles.title}>BiblioApp</Text>
+        <Text style={styles.title}>BookApp</Text>
         <Text style={styles.subtitle}>
           Preparando banco local e navegação...
         </Text>

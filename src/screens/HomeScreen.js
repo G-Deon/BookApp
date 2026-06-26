@@ -1,8 +1,8 @@
-import { Image, StyleSheet, Text, View } from 'react-native';
+import { Image, StyleSheet, Text, View } from "react-native";
 
-import { BOOK_ICON } from '../constants/assets';
-import { COLORS, SHADOW } from '../constants/theme';
-import { useAppContext } from '../context/AppContext';
+import { LOGO } from "../constants/assets";
+import { COLORS, SHADOW } from "../constants/theme";
+import { useAppContext } from "../context/AppContext";
 
 function DashboardCard({ label, value }) {
   return (
@@ -21,10 +21,12 @@ export default function HomeScreen() {
   return (
     <View style={styles.container}>
       <View style={styles.hero}>
-        <Image source={BOOK_ICON} style={styles.heroImage} />
+        <Image source={LOGO} style={styles.heroImage} />
         <View style={styles.heroText}>
-          <Text style={styles.title}>BiblioApp</Text>
-          <Text style={styles.subtitle}>Seu gerenciador de biblioteca pessoal.</Text>
+          <Text style={styles.title}>BookApp</Text>
+          <Text style={styles.subtitle}>
+            Seu gerenciador de biblioteca pessoal.
+          </Text>
         </View>
       </View>
 
@@ -45,8 +47,8 @@ const styles = StyleSheet.create({
     backgroundColor: COLORS.background,
   },
   hero: {
-    flexDirection: 'row',
-    alignItems: 'center',
+    flexDirection: "row",
+    alignItems: "center",
     gap: 16,
     marginBottom: 24,
     padding: 18,
@@ -64,7 +66,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontSize: 28,
-    fontWeight: '900',
+    fontWeight: "900",
     color: COLORS.text,
   },
   subtitle: {
@@ -73,14 +75,14 @@ const styles = StyleSheet.create({
     color: COLORS.muted,
   },
   grid: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
+    flexDirection: "row",
+    flexWrap: "wrap",
     gap: 14,
   },
   dashboardCard: {
-    width: '48%',
+    width: "47%",
     minHeight: 110,
-    justifyContent: 'center',
+    justifyContent: "center",
     borderRadius: 18,
     padding: 16,
     backgroundColor: COLORS.card,
@@ -90,13 +92,13 @@ const styles = StyleSheet.create({
   },
   cardLabel: {
     fontSize: 14,
-    fontWeight: '700',
+    fontWeight: "700",
     color: COLORS.muted,
   },
   cardValue: {
     marginTop: 12,
     fontSize: 28,
-    fontWeight: '900',
+    fontWeight: "900",
     color: COLORS.primary,
   },
 });

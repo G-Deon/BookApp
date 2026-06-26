@@ -1,6 +1,6 @@
 import * as SQLite from "expo-sqlite";
 
-const DATABASE_NAME = "biblioapp.db";
+const DATABASE_NAME = "BookApp.db";
 
 const CREATE_SCHEMA_SQL = `
 PRAGMA foreign_keys = ON;
